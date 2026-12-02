@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Updated dependency: cryptography 50.0.2 → 51.0.0
 - Updated dependencies: docling 2.153.0 → 2.154.0, docling-slim 2.153.0 → 2.154.0
 - Updated dependencies: fastmcp 4.2.5 → 4.2.6, fastmcp-slim 4.2.5 → 4.2.6; transitive authlib removed (no longer required by fastmcp)
 - Updated dependencies: docling 2.149.0 → 2.150.0, docling-slim 2.149.0 → 2.150.0, fastmcp 4.1.7 → 4.1.8, fastmcp-slim 4.1.7 → 4.1.8
