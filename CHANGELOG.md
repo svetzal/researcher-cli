@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- Updated transitive dependency filelock 4.2.1 → 4.3.3 to resolve CVE-2026-144333, CVE-2026-144334, CVE-2026-144335, CVE-2026-144336, CVE-2026-144338, CVE-2026-144339, CVE-2026-144340, CVE-2026-144342, CVE-2026-144349 to CVE-2026-144353, CVE-2026-144381 to CVE-2026-144389, CVE-2026-144391 to CVE-2026-144395 and CVE-2026-144403 to CVE-2026-144405 (fixed in 4.3.0; CVE-2026-144405 fixed in 4.2.12). filelock comes in through huggingface-hub.
 - Updated transitive dependency soupsieve 2.10 → 4.0 to resolve CVE-2026-126190 (fixed in 4.0.0). soupsieve comes in through beautifulsoup4, which docling uses.
 - Updated transitive dependency oauthlib 4.0.0 → 4.0.1 to resolve CVE-2026-49272.
 - Updated transitive dependency joserfc 1.7.5 → 1.7.7 to resolve CVE-2026-119284 (fixed in 1.7.6).
