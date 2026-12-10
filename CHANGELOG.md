@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Updated dependencies: fastmcp 4.2.7 → 4.2.8, fastmcp-slim 4.2.7 → 4.2.8
 - Updated dependencies: docling 2.155.0 → 2.156.0, docling-slim 2.155.0 → 2.156.0, docling-core 2.108.0 → 2.109.0
 - Updated dependency: cryptography 50.0.2 → 51.0.0
 - Updated dependencies: docling 2.153.0 → 2.154.0, docling-slim 2.153.0 → 2.154.0
