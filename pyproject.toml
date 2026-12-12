@@ -16,6 +16,7 @@ dependencies = [
     "fastmcp>=2.0.0",
     "pyyaml>=6.0.3",
     "cryptography>=46.0.7",
+    "meteorjson[orjson]>=3.13.0,<4",
 ]
 
 [project.scripts]
@@ -64,3 +65,9 @@ dev = [
 # docling-core/-slim/-parse/-ibm-models still declare pillow<13.0.0, so override that
 # upper bound. Remove this override once docling's packages allow pillow 13.
 override-dependencies = ["pillow>=13.0.0"]
+# Security: every orjson release chromadb accepts (>=3.9.12) is affected by at least one of
+# PYSEC-2026-4403, -4404, -4405, -4406. As of 2026-12-12 their OSV entries list no fixed
+# release (affected through 3.13.0, the latest on PyPI). chromadb imports orjson
+# unconditionally, so exclude it and let meteorjson[orjson], Trail of Bits' patched fork,
+# serve `import orjson`. Remove both once a fixed orjson is released or chromadb drops it.
+exclude-dependencies = ["orjson"]
