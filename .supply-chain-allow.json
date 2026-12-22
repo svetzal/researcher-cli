@@ -60,6 +60,16 @@
       "cve": "GHSA-xph7-9rjv-w5fr",
       "reason": "SimpleRBACAuthorizationProvider on the ChromaDB HTTP server ignores tenant/database/collection scope. Aliases: PYSEC-2026-3815, CVE-2026-45831. researcher-cli uses chromadb only as the embedded chromadb.PersistentClient (researcher/gateways/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
       "expires": "2027-03-21"
+    },
+    {
+      "cve": "CVE-2026-137940",
+      "reason": "Hardware exception when pillow's ImageMath divides or takes a modulo of INT32_MIN by -1. Alias: GHSA-rr9w-vmjp-9cg9. Neither researcher-cli nor any package in uv.lock (Linux and macOS) uses ImageMath, checked 2026-12-22 by searching every installed module. Accepted by Stacey 2026-12-22 for up to 90 days. pillow 13.0.0 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
+    },
+    {
+      "cve": "GHSA-rr9w-vmjp-9cg9",
+      "reason": "Hardware exception when pillow's ImageMath divides or takes a modulo of INT32_MIN by -1. Alias: CVE-2026-137940. Neither researcher-cli nor any package in uv.lock (Linux and macOS) uses ImageMath, checked 2026-12-22 by searching every installed module. Accepted by Stacey 2026-12-22 for up to 90 days. pillow 13.0.0 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     }
   ]
 }
