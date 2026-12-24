@@ -24,6 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Updated dependencies: docling 2.159.1 → 2.159.2, docling-slim 2.159.1 → 2.159.2
 - Updated dependencies: fastmcp 4.2.10 → 4.2.11, fastmcp-slim 4.2.10 → 4.2.11; truststore 0.10.4 → 0.10.5 (new fastmcp dependency)
 - Updated dependencies: fastmcp 4.2.8 → 4.2.9, fastmcp-slim 4.2.8 → 4.2.9
 - Updated dependencies: fastmcp 4.2.7 → 4.2.8, fastmcp-slim 4.2.7 → 4.2.8
